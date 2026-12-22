@@ -91,3 +91,12 @@ if puan1 == puan2:
         puan1 = puan1 + 1
     elif deneme2 < deneme1:
         puan2 = puan2 + 1
+print("Oyuncu 1:", puan1)
+print("Oyuncu 2:", puan2)
+
+if puan1 > puan2:
+    print("Oyuncu 1 kazandı")
+elif puan2 > puan1:
+    print("Oyuncu 2 kazandı")
+else:
+    print("Berabere")
