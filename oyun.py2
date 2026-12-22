@@ -29,3 +29,25 @@ while tahmin != sayi:
 print("Doğru! Deneme sayısı:", deneme)
 if deneme <= 5:
     puan1 = puan1 + 1
+for i in range(1, 4):
+    print("Oyuncu 2:", i, "x 5 kaç?")
+    yazi = input()
+    while not yazi.isdigit():
+        yazi = input("Lütfen bir sayı gir: ")
+    cevap = int(yazi)
+    if cevap == i * 5:
+        print("Doğru")
+        puan2 = puan2 + 1
+    else:
+        print("Yanlış")
+for i in range(1, 4):
+    print("Oyuncu 1:", i, "x 7 kaç?")
+    yazi = input()
+    while not yazi.isdigit():
+        yazi = input("Lütfen bir sayı gir: ")
+    cevap = int(yazi)
+    if cevap == i * 7:
+        print("Doğru")
+        puan1 = puan1 + 1
+    else:
+        print("Yanlış")
